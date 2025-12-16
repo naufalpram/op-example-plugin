@@ -68,6 +68,7 @@ module OpenProject::ProtoPlugin
         blocks.push(
           {
             name: :kittens,
+            partial: 'kittens',
             if: Proc.new { true }
           }
         )

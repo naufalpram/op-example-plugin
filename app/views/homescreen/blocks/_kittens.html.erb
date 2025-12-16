@@ -1,0 +1,23 @@
+<%= render "homescreen/blocks/header",
+           title: safe_join([op_icon("icon-cart"), " ", t(:proto_plugin_name)]) %>
+
+<div class="op-widget-box--body">
+  <p class="widget-box--additional-info">
+    A bunch of cute kittens from which to choose.
+  </p>
+
+  <ul class="widget-box--arrow-links">
+    <li>
+      <%= link_to t(:label_kittens), angular_kittens_path %>
+    </li>
+  </ul>
+
+  <div class="widget-box--buttons">
+    <%= link_to angular_kittens_path, class: "button -primary" do %>
+      <%= op_icon("button--icon icon-add") %>
+      <span class="button--text"><%= t(:label_kitten) %></span>
+    <% end %>
+  </div>
+</div>
+
+
