@@ -59,6 +59,10 @@ module OpenProject::ProtoPlugin
       ::OpenProject::ProtoPlugin::Hooks
     end
 
+    config.to_prepare do
+      ApplicationController.helper ::ToolbarHelper
+    end
+
     config.after_initialize do
       OpenProject::Static::Homescreen.manage :blocks do |blocks|
         blocks.push(
